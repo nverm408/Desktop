@@ -16,17 +16,19 @@
  - Code then reformats data into a pandas dataframe and saves the scraped information to a csv file
     - This csv will be used to build the interactive dashboard portion of the project.
 
-
   
 **Project Overview**
 
 This project scrapes NOAA oil spill incident records, cleans the extracted values, and stores them in a CSV for analysis and dashboarding. The scraper is built to be incremental, meaning it only requests incident pages that have not already been saved to the local dataset.
-This makes it well-suited for daily automated runs where the dataset is updated over time without re-downloading historical records.
+This makes it well-suited for daily automated runs where the dataset is updated over time without re-downloading historical records. 
+
+There are two pieces of code: the main scraper and the incident list. The decoupling ensures that if there's an error in finding an incident number, it doesn't halt the main scraper.
 
 
 **Files**
 
 - oil_spill_scraper.py: main scraper logic
+- checking_stuff.py: running list of incident report numbers
 - data/noaa_incidents.csv: saved incident dataset
 
 **How the Scraper Works**

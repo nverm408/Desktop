@@ -11,6 +11,7 @@
     - Longitude
     - State
     - Address
+    - Body of Water
     - Primary Threat
     - Description
  - Code then reformats data into a pandas dataframe and saves the scraped information to a csv file
@@ -30,6 +31,7 @@ There are two pieces of code: the main scraper and the incident list. The decoup
 - oil_spill_scraper.py: main scraper logic
 - checking_stuff.py: running list of incident report numbers
 - data/noaa_incidents.csv: saved incident dataset
+- inc_reg_sample_output.csv: sample incident list output from checking_stuff.py
 
 **How the Scraper Works**
 
@@ -44,6 +46,7 @@ The scraper extracts the key fields from the page:
 - Longitude
 - State
 - Address
+- Body of Water
 - Primary Threat
 - Description
 

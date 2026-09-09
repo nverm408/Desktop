@@ -30,8 +30,9 @@ There are two pieces of code: the main scraper and the incident list. The decoup
 
 - oil_spill_scraper.py: main scraper logic
 - checking_stuff.py: running list of incident report numbers
-- data/noaa_incidents.csv: saved incident dataset
 - inc_reg_sample_output.csv: sample incident list output from checking_stuff.py
+- sample_scraper_data.csv: sample scraped data output from oil_spill_scraper.py
+- data/noaa_incidents.csv: saved incident dataset (not uploaded here)
 
 **How the Scraper Works**
 
